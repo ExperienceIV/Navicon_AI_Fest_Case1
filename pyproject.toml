@@ -1,0 +1,9 @@
+[project]
+name = "radar-shift-dispatcher"
+version = "1.0.0"
+description = "Локальный пилот интеллектуального диспетчера поддержки 1С"
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.ruff]
+line-length = 120

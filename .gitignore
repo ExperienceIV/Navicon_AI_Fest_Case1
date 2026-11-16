@@ -1,0 +1,31 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+!.env.example
+data/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+coverage/
+
+# Generated local launchers contain machine-specific absolute paths.
+/Ярлыки/
+/Установить ярлыки.desktop
+
+# Local tooling and build outputs
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+*.log
+*.pid
+.obsidian/
