@@ -4,7 +4,7 @@
 
 **Navicon AI Fest · Кейс №1 · Локальный работающий пилот**
 
-[![Tests](https://github.com/ExperienceIV/Navicon_AI_Fest_Case1/actions/workflows/tests.yml/badge.svg)](https://github.com/ExperienceIV/Navicon_AI_Fest_Case1/actions/workflows/tests.yml)
+[Проверки CI (GitHub Actions)](https://github.com/ExperienceIV/Navicon_AI_Fest_Case1/actions/workflows/tests.yml)
 ![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB)
 ![Storage](https://img.shields.io/badge/SQLite-локально-003B57)
 ![Mode](https://img.shields.io/badge/режим-demo%20%2F%20live-555555)
